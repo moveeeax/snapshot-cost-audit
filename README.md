@@ -31,3 +31,7 @@ snapshot-cost-audit --provider aws --regions eu-west-1,us-east-1 \
 ## License
 
 MIT
+
+---
+
+Archived on 2026-11-05. The idea moved to [aws-orphan-finder](https://github.com/moveeeax/aws-orphan-finder/issues/5).
